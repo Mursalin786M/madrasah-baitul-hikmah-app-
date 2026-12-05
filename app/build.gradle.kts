@@ -14,7 +14,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.madrasah.baitulhikmah"
+        applicationId = "com.mursalin.madrasahbaitulhikmah"
         minSdk = 24
         targetSdk = 35
         versionCode = 1

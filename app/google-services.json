@@ -7,6 +7,25 @@
   "client": [
     {
       "client_info": {
+        "mobilesdk_app_id": "1:657873282982:android:d5cc0db730448297d95167",
+        "android_client_info": {
+          "package_name": "com.madrasah.baitulhikmah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGCU0ZVR3j7Yg7aOMZugh4Hb57jmRr-98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
         "mobilesdk_app_id": "1:657873282982:android:c2406def17222e8fd95167",
         "android_client_info": {
           "package_name": "com.mursalin.madrasahbaitulhikmah"

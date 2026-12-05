@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "657873282982",
+    "project_id": "madrasah-baitul-hikmah",
+    "storage_bucket": "madrasah-baitul-hikmah.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:657873282982:android:c2406def17222e8fd95167",
+        "android_client_info": {
+          "package_name": "com.mursalin.madrasahbaitulhikmah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGCU0ZVR3j7Yg7aOMZugh4Hb57jmRr-98"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
